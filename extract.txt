@@ -1,0 +1,4 @@
+1. Fetch the chart HTML from the assignment's questionData endpoint.
+2. Parse the embedded JSON object (`const {type, points} = {...}`) containing D01..D12 and their base64 PNG tooltip images (`data:image/png;base64,...`).
+3. Decode each base64 PNG image, upscale 2x with nearest-neighbor interpolation into a labeled grid, and read the 5-digit whole-dollar integer for each date code.
+4. Write report.json with {"assignment": "...", "values": {"D01": ..., ..., "D12": ...}}.
